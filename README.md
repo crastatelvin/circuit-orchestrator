@@ -2,7 +2,6 @@
 
 <img src="docs/media/circuit-logo.png" alt="CIRCUIT logo" width="180"/>
 
-# ⚡ CIRCUIT
 
 ### Visual AI Workflow Orchestrator — Drag, Connect, Execute
 
